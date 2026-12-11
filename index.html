@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <!-- =======================================================================
+         PORTFOLIO CONFIGURATION NOTES (GITHUB PAGES)
+         - Repository: nwihtol.github.io
+         - Resume PDF: Upload "Nicholas Wihtol - Resume.pdf" in the same root
+           folder as this index.html file so the Download Resume buttons work.
+         ======================================================================= -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nicholas Wihtol | IT Support &amp; Cybersecurity Technician</title>
+    <meta name="description" content="Nicholas Wihtol — Entry-level IT Support & Cybersecurity Technician based in Bradenton, FL.">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+                        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', '"Liberation Mono"', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#0f1115] text-[#e5e7eb] font-sans antialiased selection:bg-[#60a5fa]/20 selection:text-[#e5e7eb] overflow-x-hidden">
+
+    <!-- =======================================================================
+         1. STICKY TOP NAVIGATION BAR
+         ======================================================================= -->
+    <header class="sticky top-0 z-40 bg-[#0f1115]/95 border-b border-[#262a33]">
+        <div class="max-w-4xl mx-auto px-5 sm:px-8 h-14 flex items-center justify-between gap-4">
+            <!-- Site Title -->
+            <a href="#" class="text-sm font-semibold text-[#e5e7eb] tracking-tight hover:text-[#60a5fa] focus:outline-none focus:text-[#60a5fa] transition-colors shrink-0">
+                Nicholas Wihtol
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-6 text-sm text-[#9ca3af]" aria-label="Primary Navigation">
+                <a href="#experience" class="hover:text-[#e5e7eb] focus:outline-none focus:text-[#60a5fa] transition-colors">Experience</a>
+                <a href="#skills" class="hover:text-[#e5e7eb] focus:outline-none focus:text-[#60a5fa] transition-colors">Skills</a>
+                <a href="#certifications" class="hover:text-[#e5e7eb] focus:outline-none focus:text-[#60a5fa] transition-colors">Certifications</a>
+                <a href="#background-labs" class="hover:text-[#e5e7eb] focus:outline-none focus:text-[#60a5fa] transition-colors">Background &amp; Labs</a>
+                <a href="#contact" class="hover:text-[#e5e7eb] focus:outline-none focus:text-[#60a5fa] transition-colors">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+                    class="md:hidden px-3 py-1.5 rounded border border-[#262a33] bg-[#161920] font-mono text-xs text-[#9ca3af] hover:text-[#e5e7eb] hover:border-[#60a5fa] focus:outline-none focus:border-[#60a5fa] transition-colors">
+                Menu
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <nav id="mobile-menu" class="hidden md:hidden border-t border-[#262a33] bg-[#0f1115]" aria-label="Mobile Navigation">
+            <div class="max-w-4xl mx-auto px-5 py-3 flex flex-col gap-1 text-sm text-[#9ca3af]">
+                <a href="#experience" class="mobile-nav-link py-2.5 hover:text-[#e5e7eb] focus:text-[#60a5fa]">Experience</a>
+                <a href="#skills" class="mobile-nav-link py-2.5 hover:text-[#e5e7eb] focus:text-[#60a5fa]">Skills</a>
+                <a href="#certifications" class="mobile-nav-link py-2.5 hover:text-[#e5e7eb] focus:text-[#60a5fa]">Certifications</a>
+                <a href="#background-labs" class="mobile-nav-link py-2.5 hover:text-[#e5e7eb] focus:text-[#60a5fa]">Background &amp; Labs</a>
+                <a href="#contact" class="mobile-nav-link py-2.5 hover:text-[#e5e7eb] focus:text-[#60a5fa]">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-5 sm:px-8">
+
+        <!-- ===================================================================
+             2. HERO SECTION
+             =================================================================== -->
+        <section class="pt-12 pb-12 sm:pt-16 sm:pb-14 border-b border-[#262a33]">
+            <h1 class="text-2xl sm:text-3xl font-semibold text-[#e5e7eb] tracking-tight">
+                Nicholas Wihtol
+            </h1>
+            <p class="mt-2 font-mono text-xs sm:text-sm text-[#9ca3af]">
+                IT Support &amp; Cybersecurity Technician &middot; Bradenton, FL
+            </p>
+
+            <p class="mt-5 text-sm sm:text-base text-[#9ca3af] leading-relaxed max-w-[70ch]">
+                Entry-level IT and cybersecurity technician with over three years of contracted freelance IT support, hardware repair, and low-voltage networking experience, paired with over three and a half years of HIPAA-compliant operations and customer service in a regulated healthcare environment.
+            </p>
+
+            <!-- Primary Actions & External Links -->
+            <div class="mt-7 flex flex-wrap items-center gap-3 text-sm">
+                <a href="Nicholas%20Wihtol%20-%20Resume.pdf" download="Nicholas Wihtol - Resume.pdf"
+                   class="px-4 py-2 rounded border border-[#262a33] bg-[#161920] text-[#e5e7eb] hover:border-[#60a5fa] hover:text-[#60a5fa] focus:outline-none focus:border-[#60a5fa] transition-colors">
+                    Download Resume
+                </a>
+                <button type="button" data-copy-email
+                        class="px-4 py-2 rounded border border-[#262a33] bg-[#161920] text-[#e5e7eb] hover:border-[#60a5fa] hover:text-[#60a5fa] focus:outline-none focus:border-[#60a5fa] transition-colors cursor-pointer">
+                    Copy Email
+                </button>
+                <span class="hidden sm:inline text-[#262a33] select-none" aria-hidden="true">|</span>
+                <div class="flex flex-wrap items-center gap-4">
+                    <a href="https://www.linkedin.com/in/nicholas-wihtol-4a20a1424" target="_blank" rel="noopener noreferrer"
+                       class="text-[#60a5fa] hover:underline focus:outline-none focus:underline">
+                        LinkedIn
+                    </a>
+                    <a href="https://github.com/Nwihtol" target="_blank" rel="noopener noreferrer"
+                       class="text-[#60a5fa] hover:underline focus:outline-none focus:underline">
+                        GitHub
+                    </a>
+                    <a href="https://www.credly.com/users/nicholas-wihtol" target="_blank" rel="noopener noreferrer"
+                       class="text-[#60a5fa] hover:underline focus:outline-none focus:underline">
+                        Credly
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             3. PROFESSIONAL EXPERIENCE SECTION
+             =================================================================== -->
+        <section id="experience" class="py-12 border-b border-[#262a33] scroll-mt-16">
+            <div class="flex items-baseline justify-between mb-8">
+                <h2 class="text-lg font-semibold text-[#e5e7eb] tracking-tight">Professional Experience</h2>
+                <span class="font-mono text-xs text-[#9ca3af]">01</span>
+            </div>
+
+            <div class="divide-y divide-[#262a33]">
+                <!-- Role 1: Johnson Pilot Car Service -->
+                <article class="pb-8">
+                    <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+                        <div>
+                            <h3 class="text-base font-medium text-[#e5e7eb]">IT Support &amp; Hardware Technician (Freelance)</h3>
+                            <p class="text-sm text-[#9ca3af]">Johnson Pilot Car Service &middot; Pensacola, FL</p>
+                        </div>
+                        <span class="font-mono text-xs text-[#9ca3af] shrink-0">June 2023 &ndash; Present</span>
+                    </div>
+
+                    <ul class="mt-4 space-y-2 text-sm text-[#9ca3af] leading-relaxed list-disc pl-5 marker:text-[#262a33]">
+                        <li>Diagnose and resolve hardware, software, and peripheral issues across desktop environments to minimize downtime and maintain operational continuity.</li>
+                        <li>Perform custom computer assembly, component installation, hardware upgrades, and preventive maintenance.</li>
+                        <li>Deploy, terminate, test, and label low-voltage Ethernet network cabling to establish reliable local network connectivity.</li>
+                        <li>Evaluate client technical requirements to provide hardware procurement recommendations and component sourcing.</li>
+                    </ul>
+                </article>
+
+                <!-- Role 2: Publix Pharmacy -->
+                <article class="pt-8">
+                    <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+                        <div>
+                            <h3 class="text-base font-medium text-[#e5e7eb]">Licensed Pharmacy Technician</h3>
+                            <p class="text-sm text-[#9ca3af]">Publix Pharmacy &middot; Pensacola, FL</p>
+                        </div>
+                        <span class="font-mono text-xs text-[#9ca3af] shrink-0">February 2023 &ndash; Present</span>
+                    </div>
+
+                    <ul class="mt-4 space-y-2 text-sm text-[#9ca3af] leading-relaxed list-disc pl-5 marker:text-[#262a33]">
+                        <li>Maintain patient databases while enforcing strict adherence to HIPAA and PHI security regulations.</li>
+                        <li>Streamline insurance claims processing and prescription data entry, collaborating with healthcare providers to resolve billing and clinical inquiries.</li>
+                        <li>Oversee inventory tracking, auditing, and secure handling of regulated pharmaceuticals under federal guidelines.</li>
+                        <li>Deliver high-volume customer service, conflict resolution, and de-escalation in a fast-paced environment.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             4. TECHNICAL & PROFESSIONAL SKILLS SECTION (2x2 GRID)
+             =================================================================== -->
+        <section id="skills" class="py-12 border-b border-[#262a33] scroll-mt-16">
+            <div class="flex items-baseline justify-between mb-8">
+                <h2 class="text-lg font-semibold text-[#e5e7eb] tracking-tight">Technical &amp; Professional Skills</h2>
+                <span class="font-mono text-xs text-[#9ca3af]">02</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- Cell 1: Hardware & Operating Systems -->
+                <div class="p-5 rounded border border-[#262a33] bg-[#161920]">
+                    <h3 class="font-mono text-xs uppercase tracking-wider text-[#e5e7eb] pb-3 mb-3 border-b border-[#262a33]">
+                        Hardware &amp; Operating Systems
+                    </h3>
+                    <p class="text-sm text-[#9ca3af] leading-relaxed">
+                        Hardware Diagnostics, Component-Level Repair, Computer Assembly &amp; Disassembly, Hardware Upgrades, Windows 11 / 10 / 7 / XP, OS Installation &amp; Troubleshooting, Virtual Desktop, Peripheral &amp; Printer Support
+                    </p>
+                </div>
+
+                <!-- Cell 2: Networking & Infrastructure -->
+                <div class="p-5 rounded border border-[#262a33] bg-[#161920]">
+                    <h3 class="font-mono text-xs uppercase tracking-wider text-[#e5e7eb] pb-3 mb-3 border-b border-[#262a33]">
+                        Networking &amp; Infrastructure
+                    </h3>
+                    <p class="text-sm text-[#9ca3af] leading-relaxed">
+                        Low-Voltage Ethernet Cabling, Cable Termination &amp; Testing, LAN Configuration, WAN Fundamentals, TCP/IP, DNS, DHCP, Wi-Fi &amp; VPN Troubleshooting, Cisco Packet Tracer
+                    </p>
+                </div>
+
+                <!-- Cell 3: Security & Technical Support -->
+                <div class="p-5 rounded border border-[#262a33] bg-[#161920]">
+                    <h3 class="font-mono text-xs uppercase tracking-wider text-[#e5e7eb] pb-3 mb-3 border-b border-[#262a33]">
+                        Security &amp; Technical Support
+                    </h3>
+                    <p class="text-sm text-[#9ca3af] leading-relaxed">
+                        Active Directory, Cybersecurity Fundamentals, Access Control, Microsoft Applications, Google Workspace, End-User Support, Ticket Triage, Technical &amp; Knowledge Base Documentation
+                    </p>
+                </div>
+
+                <!-- Cell 4: Compliance & Operations -->
+                <div class="p-5 rounded border border-[#262a33] bg-[#161920]">
+                    <h3 class="font-mono text-xs uppercase tracking-wider text-[#e5e7eb] pb-3 mb-3 border-b border-[#262a33]">
+                        Compliance &amp; Operations
+                    </h3>
+                    <p class="text-sm text-[#9ca3af] leading-relaxed">
+                        HIPAA Compliance, PHI Data Handling, Regulatory Compliance, Insurance Claim Processing, Inventory Auditing, Conflict Resolution &amp; De-escalation
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             5. CERTIFICATIONS & EDUCATION SECTION (TWO-COLUMN SPLIT)
+             =================================================================== -->
+        <section id="certifications" class="py-12 border-b border-[#262a33] scroll-mt-16">
+            <div class="flex items-baseline justify-between mb-8">
+                <h2 class="text-lg font-semibold text-[#e5e7eb] tracking-tight">Certifications &amp; Education</h2>
+                <span class="font-mono text-xs text-[#9ca3af]">03</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-0">
+                <!-- Left Column: Completed -->
+                <div class="md:pr-8 md:border-r md:border-[#262a33]">
+                    <div class="flex items-baseline justify-between gap-2 mb-4">
+                        <h3 class="font-mono text-xs uppercase tracking-wider text-[#e5e7eb]">Completed</h3>
+                        <a href="https://www.credly.com/users/nicholas-wihtol" target="_blank" rel="noopener noreferrer"
+                           class="font-mono text-xs text-[#60a5fa] hover:underline focus:outline-none focus:underline">
+                            Verify on Credly
+                        </a>
+                    </div>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex flex-col">
+                            <span class="text-[#e5e7eb]">Cisco IT Essentials (Y100500 OCP A 26-27)</span>
+                            <span class="font-mono text-xs text-[#9ca3af]">George Stone Technical College</span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-[#e5e7eb]">ITS Device Configuration and Management (Windows 11)</span>
+                            <span class="font-mono text-xs text-[#9ca3af]">Certiport</span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-[#e5e7eb]">ITS Device Configuration and Management (Windows 10)</span>
+                            <span class="font-mono text-xs text-[#9ca3af]">Certiport</span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-[#e5e7eb]">Licensed Pharmacy Technician</span>
+                            <span class="font-mono text-xs text-[#9ca3af]">State of Florida</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Right Column: In Progress & Education -->
+                <div class="md:pl-8 pt-8 md:pt-0 border-t md:border-t-0 border-[#262a33]">
+                    <h3 class="font-mono text-xs uppercase tracking-wider text-[#e5e7eb] mb-4">In Progress &amp; Education</h3>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex flex-col">
+                            <span class="text-[#e5e7eb]">Applied Cybersecurity Program</span>
+                            <span class="font-mono text-xs text-[#9ca3af]">George Stone Technical College (Aug 2026 &ndash; Present)</span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-[#e5e7eb]">CompTIA A+</span>
+                            <span class="font-mono text-xs text-[#9ca3af]">In Progress</span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-[#e5e7eb]">CompTIA Network+</span>
+                            <span class="font-mono text-xs text-[#9ca3af]">In Progress</span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-[#e5e7eb]">CompTIA Security+</span>
+                            <span class="font-mono text-xs text-[#9ca3af]">In Progress</span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="text-[#e5e7eb]">CompTIA Tech+</span>
+                            <span class="font-mono text-xs text-[#9ca3af]">In Progress</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             6. PERSONAL BACKGROUND & LABS SECTION
+             =================================================================== -->
+        <section id="background-labs" class="py-12 border-b border-[#262a33] scroll-mt-16">
+            <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-8">
+                <div>
+                    <h2 class="text-lg font-semibold text-[#e5e7eb] tracking-tight">Personal Background &amp; Labs</h2>
+                    <p class="mt-1 font-mono text-xs text-[#9ca3af]">Independent technical background &amp; self-study (separate from professional employment)</p>
+                </div>
+                <span class="font-mono text-xs text-[#9ca3af]">04</span>
+            </div>
+
+            <div class="divide-y divide-[#262a33]">
+                <!-- Item 1: Personal PC Hardware & Diagnostics -->
+                <article class="pb-7">
+                    <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+                        <h3 class="text-base font-medium text-[#e5e7eb]">Personal PC Hardware &amp; Diagnostics</h3>
+                        <span class="font-mono text-xs text-[#9ca3af] shrink-0">12+ Years &mdash; Personal Experience, Non-Professional</span>
+                    </div>
+                    <p class="mt-3 text-sm text-[#9ca3af] leading-relaxed">
+                        Over a decade of self-taught personal experience building, upgrading, and troubleshooting custom desktop PCs, BIOS/UEFI tuning, component diagnostics, and Windows OS administration.
+                    </p>
+                </article>
+
+                <!-- Item 2: TryHackMe Hands-On Labs -->
+                <article class="py-7">
+                    <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+                        <h3 class="text-base font-medium text-[#e5e7eb]">TryHackMe Hands-On Labs</h3>
+                        <span class="font-mono text-xs text-[#9ca3af] shrink-0">Ongoing</span>
+                    </div>
+                    <p class="mt-3 text-sm text-[#9ca3af] leading-relaxed">
+                        Ongoing practical cybersecurity exercises covering networking fundamentals, endpoint security, and structured troubleshooting.
+                    </p>
+                </article>
+
+                <!-- Item 3: Personal Utility Projects -->
+                <article class="pt-7">
+                    <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+                        <h3 class="text-base font-medium text-[#e5e7eb]">Personal Utility Projects</h3>
+                        <span class="font-mono text-xs text-[#9ca3af] shrink-0">Independent Builds</span>
+                    </div>
+                    <p class="mt-3 text-sm text-[#9ca3af] leading-relaxed">
+                        Built custom Mozilla Firefox text-to-speech browser extensions for coursework accessibility and local Windows desktop utility applications.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             7. CONTACT SECTION
+             =================================================================== -->
+        <section id="contact" class="py-12 scroll-mt-16">
+            <div class="flex items-baseline justify-between mb-6">
+                <h2 class="text-lg font-semibold text-[#e5e7eb] tracking-tight">Contact</h2>
+                <span class="font-mono text-xs text-[#9ca3af]">05</span>
+            </div>
+
+            <div class="p-6 rounded border border-[#262a33] bg-[#161920] flex flex-col gap-5">
+                <div class="flex flex-wrap items-center gap-3 text-sm">
+                    <a href="mailto:nwihtol17@gmail.com" class="font-mono text-[#60a5fa] hover:underline focus:outline-none focus:underline">
+                        nwihtol17@gmail.com
+                    </a>
+                    <button type="button" data-copy-email
+                            class="px-3 py-1.5 rounded border border-[#262a33] bg-[#0f1115] font-mono text-xs text-[#e5e7eb] hover:border-[#60a5fa] hover:text-[#60a5fa] focus:outline-none focus:border-[#60a5fa] transition-colors cursor-pointer">
+                        Copy Email
+                    </button>
+                </div>
+
+                <div class="pt-4 border-t border-[#262a33] flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+                    <a href="Nicholas%20Wihtol%20-%20Resume.pdf" download="Nicholas Wihtol - Resume.pdf"
+                       class="text-[#e5e7eb] hover:text-[#60a5fa] focus:outline-none focus:text-[#60a5fa] transition-colors">
+                        Download Resume
+                    </a>
+                    <a href="https://www.linkedin.com/in/nicholas-wihtol-4a20a1424" target="_blank" rel="noopener noreferrer"
+                       class="text-[#9ca3af] hover:text-[#60a5fa] focus:outline-none focus:text-[#60a5fa] transition-colors">
+                        LinkedIn
+                    </a>
+                    <a href="https://github.com/Nwihtol" target="_blank" rel="noopener noreferrer"
+                       class="text-[#9ca3af] hover:text-[#60a5fa] focus:outline-none focus:text-[#60a5fa] transition-colors">
+                        GitHub
+                    </a>
+                    <a href="https://www.credly.com/users/nicholas-wihtol" target="_blank" rel="noopener noreferrer"
+                       class="text-[#9ca3af] hover:text-[#60a5fa] focus:outline-none focus:text-[#60a5fa] transition-colors">
+                        Credly
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =======================================================================
+         FOOTER
+         ======================================================================= -->
+    <footer class="border-t border-[#262a33] mt-4">
+        <div class="max-w-4xl mx-auto px-5 sm:px-8 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 font-mono text-xs text-[#9ca3af]">
+            <span>&copy; 2026 Nicholas Wihtol</span>
+            <span>Bradenton, FL</span>
+        </div>
+    </footer>
+
+    <!-- Minimal Script: Mobile Menu Toggle & Reliable Clipboard Copy -->
+    <script>
+        (function () {
+            const EMAIL_ADDRESS = 'nwihtol17@gmail.com';
+
+            // 1. Mobile Menu Toggle
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener('click', function () {
+                    const isHidden = mobileMenu.classList.toggle('hidden');
+                    menuBtn.setAttribute('aria-expanded', String(!isHidden));
+                    menuBtn.textContent = isHidden ? 'Menu' : 'Close';
+                });
+
+                mobileLinks.forEach(function (link) {
+                    link.addEventListener('click', function () {
+                        mobileMenu.classList.add('hidden');
+                        menuBtn.setAttribute('aria-expanded', 'false');
+                        menuBtn.textContent = 'Menu';
+                    });
+                });
+            }
+
+            // 2. Copy Email Buttons (iframe-safe execCommand fallback)
+            const copyButtons = document.querySelectorAll('[data-copy-email]');
+
+            copyButtons.forEach(function (btn) {
+                let resetTimer = null;
+                btn.addEventListener('click', function () {
+                    try {
+                        const textarea = document.createElement('textarea');
+                        textarea.value = EMAIL_ADDRESS;
+                        textarea.setAttribute('readonly', '');
+                        textarea.style.position = 'fixed';
+                        textarea.style.left = '-9999px';
+                        document.body.appendChild(textarea);
+                        textarea.select();
+                        document.execCommand('copy');
+                        document.body.removeChild(textarea);
+
+                        btn.textContent = 'Copied';
+                        clearTimeout(resetTimer);
+                        resetTimer = setTimeout(function () {
+                            btn.textContent = 'Copy Email';
+                        }, 2000);
+                    } catch (err) {
+                        window.location.href = 'mailto:' + EMAIL_ADDRESS;
+                    }
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
